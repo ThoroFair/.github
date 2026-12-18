@@ -6,7 +6,7 @@
 
 <div align="center">
   <h3>An independent venture umbrella — Day Zero.</h3>
-  <p><em>“Nothing is impossible. If I think it, it can be done. If it can be done, it must be done.”</em></p>
+  <p><em>“If you think it, it can be done. If it can be done, it must be done.”</em></p>
 </div>
 
 ---
