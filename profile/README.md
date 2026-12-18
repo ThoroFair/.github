@@ -13,7 +13,7 @@
 
 ### What ThoroFair Is
 
-Right now, **ThoroFair** is an umbrella and open incubator—a home for original ideas, experiments, and tools founded by **[Jonathan Médor](https://jonathanmedor.github.io/)**.
+Right now, **ThoroFair** is an umbrella and open incubator—a home for original ideas, experiments, and tools founded by **[Jonathan Médor](https://jonathanmedor.org/)**.
 
 Long term, the vision is deliberately ambitious: to grow from a personal holding space into a full-fledged, multi-industry organization built by teams that turn sharp ideas into real-world ventures across software, security, infrastructure, and beyond.
 
@@ -32,7 +32,7 @@ It’s still day zero—and that’s the best part.
 
 ### Founder & Ecosystem
 
-- **Founder Portfolio:** [jonathanmedor.github.io](https://jonathanmedor.github.io/)
+- **Founder Portfolio:** [jonathanmedor.org](https://jonathanmedor.org/)
 - **Cybersecurity, GRC & Infrastructure Repositories:** [github.com/jonathanmedor](https://github.com/jonathanmedor)
 - **LinkedIn:** [linkedin.com/in/jonathan-medor](https://www.linkedin.com/in/jonathan-medor)
 - **Contact:** jmedor@proton.me
