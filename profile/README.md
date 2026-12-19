@@ -1,4 +1,7 @@
 <div align="center">
+
+![ThoroFair](thorofair-banner.png)
+
   <img src="./assets/thorofair-logo.jpg" alt="ThoroFair" width="640" />
 </div>
 
